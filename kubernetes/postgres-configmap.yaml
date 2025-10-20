@@ -1,0 +1,9 @@
+````yaml
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-config
+  namespace: microservices
+data:
+  POSTGRES_INITDB_ARGS: "-c max_connections=200"
+````
