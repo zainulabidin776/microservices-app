@@ -1,4 +1,3 @@
-````yaml
 apiVersion: v1
 kind: ConfigMap
 metadata:
@@ -6,4 +5,3 @@ metadata:
   namespace: microservices
 data:
   POSTGRES_INITDB_ARGS: "-c max_connections=200"
-````
